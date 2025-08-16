@@ -4,13 +4,13 @@
 
 # [User-service](https://github.com/DireSky/bookser-user-servicev )
 
+# [Availability-service](https://github.com/DireSky/bookser-availability-service)
+
 # [Appointment-service](https://github.com/DireSky/bookser-appointment-service)
 
-
+# [Notification-service](https://github.com/DireSky/bookser-notification-service)
 
 # [Metric-service](https://github.com/DireSky/bookser-metric-service)
-
-# [Notification-service](https://github.com/DireSky/bookser-notification-service)
 
 # [Shared-libs](https://github.com/DireSky/bookser-shared-libs)
 
